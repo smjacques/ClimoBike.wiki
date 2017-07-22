@@ -13,9 +13,3 @@ A ClimoBike apresenta uma forte base nos movimentos de tecnologias livres, dados
 ## Detalhes esquemáticos
 
 ![fritzing scheme](https://github.com/smjacques/climobike/blob/master/climobike/figuras/climobike_rbb.png)
-
-![ClimoBike Instalada](https://ia601501.us.archive.org/23/items/4Frontal/climobike_2.png)
-
-![Detalhe da visão da parte superior](https://ia801501.us.archive.org/23/items/4Frontal/1_superior.png)
-
-![Detalhe da visão traseira](https://ia801501.us.archive.org/23/items/4Frontal/2_traseira.png)
