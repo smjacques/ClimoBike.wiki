@@ -2,4 +2,4 @@
 
 ## Medições das variáveis
 
-# Armazenamento dos dados
+## Armazenamento dos dados
