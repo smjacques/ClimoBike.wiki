@@ -1,6 +1,6 @@
 # O que é a climobike
 
-Ciclobike é uma central de monitoramento portátil das condições climáticas e da qualidade do ar que se adapta a bicicletas. Ela é capaz de registrar os dados georreferenciados da qualidade do ar (material particulado e monóxido de carbono), temperatura e umidade utilizando um sistema simples que se adapta à bicicleta e podendo ser replicado pela pessoa interessada a partir dos arquivos disponibilizados pelo projeto.
+Climobike é uma central de monitoramento portátil das condições climáticas e da qualidade do ar que se adapta a bicicletas. Ela é capaz de registrar os dados georreferenciados da qualidade do ar (material particulado e monóxido de carbono), temperatura e umidade utilizando um sistema simples que se adapta à bicicleta e podendo ser replicado pela pessoa interessada a partir dos arquivos disponibilizados pelo projeto.
 
 Esse mapeamento climático é feito de forma colaborativa por pessoas que se interessem em contribuir na geração e compartilhamento de dados enquanto pedala pela cidade. Os dados gerados poderão ser compartilhados enviando os arquivos gravados no cartão SD para email do projeto, canal do Telegram ou diretamente para o repositório público do GitHub.
 
