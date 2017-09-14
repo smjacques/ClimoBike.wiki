@@ -11,7 +11,7 @@ A placa Uno foi substituída pelo modelo Pro Mini. Dessa forma foi possível a r
 | Esquema Inicial | Ideias de Reestruturação | Estrutura Final |
 
 Com a redução da estrutura eletrônica foi possível pensar em diferentes formas possíveis pata a estrutura externa. A partir dessa maior flexibilidade, foi escolhida a forma cilíndrica que é bastante flexível para se adaptar a diferentes modelos de bicicletas.
-Além do apelo visual, a estrutura permite a passagem das luzes de alguns dos módulos utilizados, podendo ser um dispositivo de sinalização para a bicicleta.
+Além do apelo visual, a estrutura permite a passagem das luzes de alguns dos módulos utilizados, servindo como um dispositivo de sinalização para a bicicleta.
 
 ![Estrutura Final](https://github.com/smjacques/climobike/blob/master/figuras/eletr%C3%B4nica/climobike.gif)
 
