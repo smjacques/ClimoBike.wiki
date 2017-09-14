@@ -4,7 +4,7 @@ Climobike é uma central de monitoramento portátil das condições climáticas 
 
 ![protótipo v0.1](https://raw.githubusercontent.com/smjacques/climobike/master/figuras/mec%C3%A2nica/pictures/rbb_climobike3.jpg)
 |:---:|
-| Protótipo v0.1 |
+| Protótipo v0.1 da Climobike|
 
 Esse mapeamento climático é feito de forma colaborativa por pessoas que se interessem em contribuir na geração e compartilhamento de dados enquanto pedala pela cidade. Os dados gerados poderão ser compartilhados enviando os arquivos gravados no cartão SD para email do projeto, canal do Telegram ou diretamente para o repositório público do GitHub.
 
