@@ -35,8 +35,9 @@ Obs.: O teste desse sensor nas primeiras versões do sistema é fundamental, poi
 * as medições demandam cerca de 90 segundos para serem realizadas.
 
 
-#### Sensor de Temperatura e Umidade do Ar (DHT22)
-
+#### Sensor de Temperatura e Umidade do Ar (DHT22 ou AM2303)
+Sensor de baixo consumo de energia e tamanho reduzido que é capaz de realizar medições estáveis e calibradas de temperatura e umidade do ar, além de gerar dados de temperatura relativa e umidade relativa do ar.
+A umidade é avaliada por um capacitor de polímero e a temperatura por um termômetro digital (DS18B20).
 
 
 ## Armazenamento dos dados
@@ -55,8 +56,11 @@ http://www.ijste.org/articles/IJSTEV2I10132.pdf
 http://www.sciencedirect.com/science/article/pii/S221418041630006X
 
 DHT22
-https://www.terraelectronica.ru/show_pdf.php?pdf=%2Fds%2Fpdf%2Fd%2Fdht-humidity-sensing.pdf
+https://cdn-shop.adafruit.com/datasheets/Digital+humidity+and+temperature+sensor+AM2302.pdf
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030251/
+https://www.irjet.net/archives/V4/i2/IRJET-V4I276.pdf
+https://www.researchgate.net/profile/Harreez_Villaruz/publication/304297354_Low-cost_weather_monitoring_system_with_online_logging_and_data_visualization/links/5846384008ae61f75dd7d346/Low-cost-weather-monitoring-system-with-online-logging-and-data-visualization.pdf
+
 
 
 
