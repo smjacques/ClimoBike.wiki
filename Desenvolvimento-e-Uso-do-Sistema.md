@@ -48,8 +48,8 @@ Nessa versão inicial, os dados armazenados precisam ser compartilhados pelo usu
 ## Referências
 PPD42
 Gao, Meiling [A distributed network of low-cost continuous reading sensors to measure spatiotemporal variations of PM2.5 in Xi'an, China](http://www.sciencedirect.com/science/article/pii/S0269749115000160). Environmental Pollution. v. 199, p. 56-65. Abril 2015.
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789
-https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors
+Austin, Elena; Novosselov,Igor; Seto, Edmund; Yost, Michael G. [Laboratory Evaluation of the Shinyei PPD42NS Low-Cost Particulate Matter Sensor](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789). PLoS ONE 10(9): e0137789.
+Public Lab[Evaluating low-cost optical dust sensors](https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors)
 
 MQ-7
 https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf
