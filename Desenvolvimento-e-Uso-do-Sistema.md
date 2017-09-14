@@ -18,7 +18,7 @@ Como foi escolhido um cilindro em acrílico, a estrutura permite a passagem das 
 ## Medições das variáveis
 O sistema utiliza vários sensores que fazem as medições diretas e, em alguns casos, são também base de cálculos para alguns índices.
 
-#### Sensor de Poeira (PPD42 ou DSM501A) [<sup>1</sup>](http://www.sciencedirect.com/science/article/pii/S0269749115000160)
+#### Sensor de Poeira (PPD42 ou DSM501A) [<sup>[1]</sup>](http://www.sciencedirect.com/science/article/pii/S0269749115000160)
 Sensor capaz de detectar com alta sensibilidade partículas acima de 1 µm e fornecendo a densidade de partículas a partir da contagem da mesma.
 Esse sensor foi utilizado na climobike considerando particulados menores (entre 3-10 µm) e particulado menores (1-2 µm).
 
@@ -35,7 +35,7 @@ Obs.: O teste desse sensor nas primeiras versões do sistema é fundamental, poi
 * as medições demandam cerca de 90 segundos para serem realizadas.
 
 
-#### Sensor de Temperatura e Umidade do Ar (DHT22 ou AM2303) [<sup>3</sup>](https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf)
+#### Sensor de Temperatura e Umidade do Ar (DHT22 ou AM2303) [<sup>[3]</sup>](https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf)
 Sensor de baixo consumo de energia e tamanho reduzido que é capaz de realizar medições estáveis e calibradas de temperatura e umidade do ar, além de gerar dados de temperatura relativa e umidade relativa do ar.
 A umidade é avaliada por um capacitor de polímero e a temperatura por um termômetro digital (DS18B20).
 
