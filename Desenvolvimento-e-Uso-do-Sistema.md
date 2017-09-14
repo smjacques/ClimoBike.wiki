@@ -21,9 +21,6 @@ O sistema utiliza vários sensores que fazem as medições diretas e, em alguns 
 #### Sensor de Poeira (PPD42 ou DSM501A)
 Sensor capaz de detectar com alta sensibilidade partículas acima de 1 µm e fornecendo a densidade de partículas a partir da contagem da mesma.
 Esse sensor foi utilizado na climobike considerando particulados menores (entre 3-10 µm) e particulado menores (1-2 µm).
-http://www.sciencedirect.com/science/article/pii/S0269749115000160
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789
-https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors
 
 #### Sensor de Monóxido de Carbono (MQ-7)
 
@@ -35,3 +32,8 @@ https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-s
 
 Uma vez que o GPS receba as informações dos satélites, um arquivo CSV é criado e os dados do monitoramento começam a ser registrados.
 Nessa versão inicial, os dados armazenados precisam ser compartilhados pelo usuário nas plataformas listadas em 
+
+
+http://www.sciencedirect.com/science/article/pii/S0269749115000160
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789
+https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors
