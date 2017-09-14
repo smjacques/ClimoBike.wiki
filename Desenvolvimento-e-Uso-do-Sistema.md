@@ -30,7 +30,10 @@ Altas temperaturas: aquecimento a 5V
 
 Os dados serão obtidos apenas dos sinais analógicos que informarão o nível de CO.
 
-Obs.: O teste desse sensor nas primeiras versões do sistema é fundamental, pois o manual destaca que vibrações podem causar alteração nas medições.
+Obs.: O teste desse sensor nas primeiras versões do sistema é fundamental, pois o manual destaca que
+* vibrações podem causar alteração nas medições.
+* as medições demandam cerca de 90 segundos para serem realizadas.
+
 
 #### Sensor de Temperatura e Umidade do Ar (DHT22)
 
@@ -41,7 +44,19 @@ Obs.: O teste desse sensor nas primeiras versões do sistema é fundamental, poi
 Uma vez que o GPS receba as informações dos satélites, um arquivo CSV é criado e os dados do monitoramento começam a ser registrados.
 Nessa versão inicial, os dados armazenados precisam ser compartilhados pelo usuário nas plataformas listadas em 
 
-
+PPD42
 http://www.sciencedirect.com/science/article/pii/S0269749115000160
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789
 https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors
+
+MQ-7
+https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf
+http://www.ijste.org/articles/IJSTEV2I10132.pdf
+http://www.sciencedirect.com/science/article/pii/S221418041630006X
+
+DHT22
+https://www.terraelectronica.ru/show_pdf.php?pdf=%2Fds%2Fpdf%2Fd%2Fdht-humidity-sensing.pdf
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030251/
+
+
+
