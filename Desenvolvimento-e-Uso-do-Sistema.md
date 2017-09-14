@@ -22,7 +22,7 @@ O sistema utiliza vários sensores que fazem as medições diretas e, em alguns 
 Sensor capaz de detectar com alta sensibilidade partículas acima de 1 µm e fornecendo a densidade de partículas a partir da contagem da mesma.
 Esse sensor foi utilizado na climobike considerando particulados menores (entre 3-10 µm) e particulado menores (1-2 µm).
 
-#### Sensor de Monóxido de Carbono (MQ-7)[[<sup>2</sup>]](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf)
+#### Sensor de Monóxido de Carbono (MQ-7)[(<sup>2</sup>)](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf)
 Sensor com alta sensibilidade de detecção de CO que realiza as medições pelo método de ciclos de alta e baixa temperaturas.
 A alta temperatura remove os demais gases presentes e as medições são feitas em altas temperaturas.
 Baixas temperaturas: aquecimento a 1,5V
