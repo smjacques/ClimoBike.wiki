@@ -7,6 +7,7 @@ A placa Uno foi substituída pelo modelo Pro Mini. Dessa forma foi possível a r
 
 ### Definição da Estrutura do Sistema
 | [![esquema inicial](https://raw.githubusercontent.com/smjacques/climobike/master/figuras/mec%C3%A2nica/esquema/climobike.png)] | [![Reformulação](https://raw.githubusercontent.com/smjacques/climobike/master/figuras/mec%C3%A2nica/pictures/estrut_1.jpg)]| [![Estrutura Final](https://raw.githubusercontent.com/smjacques/climobike/master/figuras/mec%C3%A2nica/pictures/rbb_climobike2.jpg)]|
+|:---:|:---:|:---:|
 
 Com a redução da estrutura eletrônica foi possível pensar em diferentes formas possíveis pata a estrutura externa. A partir dessa maior flexibilidade, foi escolhida a forma cilíndrica que possui grande adaptabilidade em diferentes modelos de bicicletas
 
