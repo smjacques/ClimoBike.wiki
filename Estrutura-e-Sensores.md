@@ -13,7 +13,7 @@ Como foi escolhido um cilindro em acrílico, a estrutura permite a passagem das 
 
 ![Estrutura Final](https://github.com/smjacques/climobike/blob/master/figuras/eletr%C3%B4nica/climobike.gif)</center>
 
-## Medições das variáveis
+### Definição dos Sensores
 O sistema utiliza vários sensores que fazem as medições diretas e, em alguns casos, são também base de cálculos para alguns índices.
 
 #### Sensor de Poeira (PPD42 ou DSM501A) [<sup>[1]</sup>](http://www.sciencedirect.com/science/article/pii/S0269749115000160)
