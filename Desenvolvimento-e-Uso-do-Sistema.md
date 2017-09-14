@@ -40,7 +40,7 @@ Sensor de baixo consumo de energia e tamanho reduzido que é capaz de realizar m
 A umidade é avaliada por um capacitor de polímero e a temperatura por um termômetro digital (DS18B20).
 
 
-[armazenamento-de-dados](##Armazenamento dos dados)
+[armazenamento de dados](##Armazenamento-dos-dados)
 
 Uma vez que o GPS receba as informações dos satélites, um arquivo CSV é criado e os dados do monitoramento começam a ser registrados.
 Nessa versão inicial, os dados armazenados precisam ser compartilhados pelo usuário nas plataformas listadas em 
