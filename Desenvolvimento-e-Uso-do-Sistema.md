@@ -23,9 +23,17 @@ Sensor capaz de detectar com alta sensibilidade partículas acima de 1 µm e for
 Esse sensor foi utilizado na climobike considerando particulados menores (entre 3-10 µm) e particulado menores (1-2 µm).
 
 #### Sensor de Monóxido de Carbono (MQ-7)
+Sensor com alta sensibilidade de detecção de CO que realiza as medições pelo método de ciclos de alta e baixa temperaturas.
+A alta temperatura "limpa" os demais gases presentes e as medições são feitas em altas temperaturas.
+Baixas temperaturas: aquecimento a 1,5V
+Altas temperaturas: aquecimento a 5V
 
+Os dados serão obtidos apenas dos sinais analógicos que informarão o nível de CO.
+
+Obs.: O teste desse sensor nas primeiras versões do sistema é fundamental, pois o manual destaca que vibrações podem causar alteração nas medições.
 
 #### Sensor de Temperatura e Umidade do Ar (DHT22)
+
 
 
 ## Armazenamento dos dados
