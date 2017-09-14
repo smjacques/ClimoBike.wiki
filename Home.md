@@ -6,7 +6,7 @@ Climobike é uma central de monitoramento portátil das condições climáticas 
 |:---:|
 | Protótipo v0.1 da Climobike|
 
-Esse mapeamento climático é feito de forma colaborativa por pessoas que se interessem em contribuir na geração e compartilhamento de dados enquanto pedala pela cidade. Os dados gerados poderão ser compartilhados enviando os arquivos gravados no cartão SD para email do projeto, canal do Telegram ou diretamente para o repositório público do GitHub.
+O mapeamento climático é feito de forma colaborativa por pessoas que se interessem em contribuir na geração e compartilhamento de dados enquanto pedala pela cidade. Os dados gerados poderão ser compartilhados enviando os arquivos gravados no cartão SD para email do projeto, canal do Telegram ou diretamente para o repositório público do GitHub.
 
 Segundo o site Global Open Data Index, o acesso aos dados sobre a qualidade do ar e as condições climáticas no Brasil ainda representa uma grande barreira por estarem desatualizados ou sob licenças que limitam o acesso ou o seu uso livre. Nesse sentido, o projeto se propõe a contribuir para o incremento desses dados de forma aberta e de acesso livre para a população em geral e, em particular, para tomadores de decisão em políticas públicas.
 
