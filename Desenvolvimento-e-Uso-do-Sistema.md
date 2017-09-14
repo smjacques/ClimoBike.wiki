@@ -1,6 +1,6 @@
 ## Criando a Estrutura e Definindo os Sensores
 ### Primeiros Passos
-Os principais desafios da Climobike [<sup>1</sup>](https://github.com/smjacques/climobike/wiki/Desenvolvimento-e-Uso-do-Sistema#refer%C3%AAncias) foi definir uma estrutura adaptável ao maior número de modelos de bicicletas que utilizamos e definir quais sensores seriam utilizados dentro dessa estrutura.
+Os principais desafios da Climobike foi definir uma estrutura adaptável ao maior número de modelos de bicicletas que utilizamos e definir quais sensores seriam utilizados dentro dessa estrutura.
 No projeto original (ainda apenas no papel) o sistema contaria com uma placa Arduino Uno e sensor de UV. Logo na primeira semana de desenvolvimento essas duas escolhas foram repensadas.
 Como o sistema é móvel e em grandes cidades boa parte das vias pode estar sombreada por prédios, o uso de sensor de UV traria grande complicação na análise de dados e possivelmente seria descartado com o tempo. Por isso foi retirado.
 A placa Uno foi substituída pelo modelo Pro Mini. Dessa forma foi possível a redução no tamanho da estrutura interna e a utilização em uma placa de circuito impressa.
@@ -24,7 +24,7 @@ Esse sensor foi utilizado na climobike considerando particulados menores (entre 
 
 #### Sensor de Monóxido de Carbono (MQ-7)
 Sensor com alta sensibilidade de detecção de CO que realiza as medições pelo método de ciclos de alta e baixa temperaturas.
-A alta temperatura "limpa" os demais gases presentes e as medições são feitas em altas temperaturas.
+A alta temperatura remove os demais gases presentes e as medições são feitas em altas temperaturas.
 Baixas temperaturas: aquecimento a 1,5V
 Altas temperaturas: aquecimento a 5V
 
@@ -67,6 +67,5 @@ Baker, M.E. [Open source data logger for low-cost environmental monitoring](http
 
 Vatsal, S.; Bhavin, M. [Using Raspberry Pi To Sense Temprature and Relative Humidity](https://www.irjet.net/archives/V4/i2/IRJET-V4I276.pdf). International Research Journal of Engineering and Technology. v.4, n. 2, Fevereiro 2017.
 
-https://www.researchgate.net/profile/Harreez_Villaruz/publication/304297354_Low-cost_weather_monitoring_system_with_online_logging_and_data_visualization/links/5846384008ae61f75dd7d346/Low-cost-weather-monitoring-system-with-online-logging-and-data-visualization.pdf
-
+[Low-cost weather monitoring system with online logging and data visualization](https://www.researchgate.net/profile/Harreez_Villaruz/publication/304297354_Low-cost_weather_monitoring_system_with_online_logging_and_data_visualization/links/5846384008ae61f75dd7d346/Low-cost-weather-monitoring-system-with-online-logging-and-data-visualization.pdf). 8th IEEE International Conference Humanoid, Nanotechnology, Information Technology  Communication and Control, Environment and Management (HNICEM). Dezembro 2015. 
 
