@@ -40,11 +40,12 @@ Sensor de baixo consumo de energia e tamanho reduzido que é capaz de realizar m
 A umidade é avaliada por um capacitor de polímero e a temperatura por um termômetro digital (DS18B20).
 
 
-## Armazenamento dos dados
+[armazenamento-de-dados](##Armazenamento dos dados)
 
 Uma vez que o GPS receba as informações dos satélites, um arquivo CSV é criado e os dados do monitoramento começam a ser registrados.
 Nessa versão inicial, os dados armazenados precisam ser compartilhados pelo usuário nas plataformas listadas em 
 
+## Referências
 PPD42
 http://www.sciencedirect.com/science/article/pii/S0269749115000160
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789
@@ -61,6 +62,6 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030251/
 https://www.irjet.net/archives/V4/i2/IRJET-V4I276.pdf
 https://www.researchgate.net/profile/Harreez_Villaruz/publication/304297354_Low-cost_weather_monitoring_system_with_online_logging_and_data_visualization/links/5846384008ae61f75dd7d346/Low-cost-weather-monitoring-system-with-online-logging-and-data-visualization.pdf
 
-
+Links Externos
 
 
