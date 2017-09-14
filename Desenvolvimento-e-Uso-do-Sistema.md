@@ -47,26 +47,26 @@ Nessa versão inicial, os dados armazenados precisam ser compartilhados pelo usu
 
 ## Referências
 PPD42
-Gao, Meiling [A distributed network of low-cost continuous reading sensors to measure spatiotemporal variations of PM2.5 in Xi'an, China](http://www.sciencedirect.com/science/article/pii/S0269749115000160). Environmental Pollution. v. 199, p. 56-65. Abril 2015. 
+Gao, Meiling [A distributed network of low-cost continuous reading sensors to measure spatiotemporal variations of PM2.5 in Xi'an, China](http://www.sciencedirect.com/science/article/pii/S0269749115000160). Environmental Pollution. v. 199, p. 56-65, Abril 2015. 
 
 Austin, Elena; Novosselov,Igor; Seto, Edmund; Yost, Michael G. [Laboratory Evaluation of the Shinyei PPD42NS Low-Cost Particulate Matter Sensor](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789). PLoS ONE 10(9), Setembro 2015.
 
-Public Lab [Evaluating low-cost optical dust sensors](https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors). Março 2015
+Public Lab [Evaluating low-cost optical dust sensors](https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors), Março 2015
 
 MQ-7 
 
 [Technical Data MQ-7 Gas Sensor](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf)
 Katole, K.R.; Bagade, V.; Bangade, B.; Soni, A.; Kamde, H. [Hazardous Gas Detection 
-using Arduino](http://www.ijste.org/articles/IJSTEV2I10132.pdf). International Journal of Science and Engineering. v.2, n. 10, p. 534-538. Abril 2016. 
+using Arduino](http://www.ijste.org/articles/IJSTEV2I10132.pdf). International Journal of Science and Engineering. v.2, n. 10, p. 534-538, Abril 2016. 
 
 Ambeth K. V. D. [Human security from death defying gases using an intelligent sensor system](http://www.sciencedirect.com/science/article/pii/S221418041630006X). Sensing and Bio-Sensing Research. v.7, Março 2016. 
 
 DHT22
-https://cdn-shop.adafruit.com/datasheets/Digital+humidity+and+temperature+sensor+AM2302.pdf  
+Sparkfun. [Digital-output relative humidity & temperature sensor/module](https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf). Acessado em 14/09/2017.
 
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030251/ 
+Baker, M.E. [Open source data logger for low-cost environmental monitoring](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030251/). Biodiversity Data Journal.v.2, 2014.
 
-https://www.irjet.net/archives/V4/i2/IRJET-V4I276.pdf 
+Vatsal, S.; Bhavin, M. [Using Raspberry Pi To Sense Temprature and Relative Humidity](https://www.irjet.net/archives/V4/i2/IRJET-V4I276.pdf). International Research Journal of Engineering and Technology. v.4, n. 2, Fevereiro 2017.
 
 https://www.researchgate.net/profile/Harreez_Villaruz/publication/304297354_Low-cost_weather_monitoring_system_with_online_logging_and_data_visualization/links/5846384008ae61f75dd7d346/Low-cost-weather-monitoring-system-with-online-logging-and-data-visualization.pdf
 
