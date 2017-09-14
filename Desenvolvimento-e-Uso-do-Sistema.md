@@ -18,15 +18,12 @@ Além do apelo visual, a estrutura permite a passagem das luzes de alguns dos m�
 ## Medições das variáveis
 O sistema utiliza vários sensores que fazem as medições diretas e, em alguns casos, são também base de cálculos para alguns índices.
 
-Sensor de Poeira (PPD42 ou ???)
-Sensor de Monóxido de Carbono (MQ-7)
-Sensor de Temperatura e Umidade do Ar (DHT22)
+#### Sensor de Poeira (PPD42 ou DSM501A)
 
-As medidas de particulado em suspensão (poeira) são realizadas 
+#### Sensor de Monóxido de Carbono (MQ-7)
 
-Os dados de monóxido de carbono 
+#### Sensor de Temperatura e Umidade do Ar (DHT22)
 
-Os dados de temperatura e umidade 
 
 ## Armazenamento dos dados
 
