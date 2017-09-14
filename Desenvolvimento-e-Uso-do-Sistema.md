@@ -19,8 +19,14 @@ Como foi escolhido um cilindro em acrílico, a estrutura permite a passagem das 
 O sistema utiliza vários sensores que fazem as medições diretas e, em alguns casos, são também base de cálculos para alguns índices.
 
 #### Sensor de Poeira (PPD42 ou DSM501A)
+Sensor capaz de detectar com alta sensibilidade partículas acima de 1 µm e fornecendo a densidade de partículas a partir da contagem da mesma.
+Esse sensor foi utilizado na climobike considerando particulados menores (entre 3-10 µm) e particulado menores (1-2 µm).
+http://www.sciencedirect.com/science/article/pii/S0269749115000160
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137789
+https://publiclab.org/notes/mathew/05-05-2015/evaluating-low-cost-optical-dust-sensors
 
 #### Sensor de Monóxido de Carbono (MQ-7)
+
 
 #### Sensor de Temperatura e Umidade do Ar (DHT22)
 
