@@ -61,7 +61,6 @@ using Arduino](http://www.ijste.org/articles/IJSTEV2I10132.pdf). International J
 
 Ambeth K. V. D. [Human security from death defying gases using an intelligent sensor system](http://www.sciencedirect.com/science/article/pii/S221418041630006X). Sensing and Bio-Sensing Research. v.7, Março 2016. 
 
-DHT22
 Sparkfun. [Digital-output relative humidity & temperature sensor/module](https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf). Acessado em 14/09/2017.
 
 Baker, M.E. [Open source data logger for low-cost environmental monitoring](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030251/). Biodiversity Data Journal.v.2, 2014.
