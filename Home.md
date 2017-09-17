@@ -1,6 +1,6 @@
 # O que é a climobike
 
-Climobike é uma central de monitoramento portátil das condições climáticas e da qualidade do ar que se adapta a bicicletas. Ela é capaz de registrar os dados georreferenciados da qualidade do ar (material particulado e monóxido de carbono), temperatura e umidade utilizando um sistema simples que se adapta à bicicleta e podendo ser replicado pela pessoa interessada a partir dos arquivos disponibilizados pelo projeto.
+Climobike é uma central de monitoramento portátil das condições climáticas e da qualidade do ar que se adapta a bicicletas. Ela é capaz de registrar os dados georreferenciados da qualidade do ar (material particulado e monóxido de carbono), temperatura e umidade utilizando um sistema simples que se adapta à bicicleta.
 
 ![protótipo v0.1](https://raw.githubusercontent.com/smjacques/climobike/master/figuras/mec%C3%A2nica/pictures/rbb_climobike3.jpg)
 |:---:|
@@ -12,4 +12,4 @@ Segundo o site Global Open Data Index, o acesso aos dados sobre a qualidade do a
 
 O projeto surgiu do interesse em avaliar o quanto áreas verdes urbanas influenciam para o microclima em centros urbanos e tem seus princípios baseados em movimentos de tecnologias livres, dados abertos, ciência cidadã e emancipação tecnológica, que unem pessoas de diferentes áreas do conhecimento e estratos da sociedade em torno de temas em comum.
 
-Ao mesmo tempo que utiliza tecnologias livres, por meio de sensores e microcontroladores de códigos abertos, o projeto sensibiliza sobre questões relacionadas à qualidade ambiental e a mobilidade nas grandes cidades. Ele promove o protagonismo cidadão na geração de informações, a reapropriação dos espaços públicos e estreitamento laços sociais, aumentando a representatividade e a participação em políticas públicas nos centros urbanos.
+Ao mesmo tempo que utiliza tecnologias livres e abertas, o projeto sensibiliza sobre questões relacionadas à qualidade ambiental e a mobilidade nas grandes cidades. Ele promove o protagonismo cidadão na geração de informações, a reapropriação dos espaços públicos e estreitamento laços sociais, aumentando a representatividade e a participação em políticas públicas nos centros urbanos.
