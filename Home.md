@@ -1,15 +1,13 @@
-# O que é a climobike
+# The Climobike
 
-Climobike é uma central de monitoramento portátil das condições climáticas e da qualidade do ar que se adapta a bicicletas. Ela é capaz de registrar os dados georreferenciados da qualidade do ar (material particulado e monóxido de carbono), temperatura e umidade utilizando um sistema simples que se adapta à bicicleta.
+Climobike is a portable monitoring system for climatic conditions and air quality that adapts to many different type of bicycles. It is able to record georeferenced air quality (particulate and carbon monoxide), temperature and humidity data using a very versatile system.
 
-![protótipo v0.1](https://raw.githubusercontent.com/smjacques/climobike/master/figuras/mec%C3%A2nica/pictures/rbb_climobike3.jpg)
+![prototype v0.1](https://raw.githubusercontent.com/smjacques/climobike/master/figuras/mec%C3%A2nica/pictures/rbb_climobike3.jpg)
 |:---:|
-| Protótipo v0.1 da Climobike|
+| Cimobike - Prototype v0.1|
 
-O mapeamento climático é feito de forma colaborativa por pessoas que se interessem em contribuir na geração e compartilhamento de dados enquanto pedala pela cidade. Os dados gerados poderão ser compartilhados enviando os arquivos gravados no cartão SD para email do projeto, canal do Telegram ou diretamente para o repositório público do GitHub.
+Climate brings to bikers the protagonism of contributing to data generation and sharing while riding around the city. The data generated can be shared by WiFi or mobile data to the collaborative database of the project.
 
-Segundo o site Global Open Data Index, o acesso aos dados sobre a qualidade do ar e as condições climáticas no Brasil ainda representa uma grande barreira por estarem desatualizados ou sob licenças que limitam o acesso ou o seu uso livre. Nesse sentido, o projeto se propõe a contribuir para o incremento desses dados de forma aberta e de acesso livre para a população em geral e, em particular, para tomadores de decisão em políticas públicas.
+According to the Global Open Data Index website, access to data on air quality and climatic conditions still represents a major barrier in many country because they are outdated or under licenses that limit access or free use. In this sense, the project contributes to the increase of this data for the society in general and, in particular, for decision makers in public policies. From the information sampled by Climobike it will be possible to identify and compare in real-time different sites in the cities according to the air quality and weather condition.
 
-O projeto surgiu do interesse em avaliar o quanto áreas verdes urbanas influenciam para o microclima em centros urbanos e tem seus princípios baseados em movimentos de tecnologias livres, dados abertos, ciência cidadã e emancipação tecnológica, que unem pessoas de diferentes áreas do conhecimento e estratos da sociedade em torno de temas em comum.
-
-Ao mesmo tempo que utiliza tecnologias livres e abertas, o projeto sensibiliza sobre questões relacionadas à qualidade ambiental e a mobilidade nas grandes cidades. Ele promove o protagonismo cidadão na geração de informações, a reapropriação dos espaços públicos e estreitamento laços sociais, aumentando a representatividade e a participação em políticas públicas nos centros urbanos.
+The project sensitizes on issues related to environmental quality and mobility in large cities. It promotes citizen protagonism in the generation of information, attracts the interest of companies managing public bicicle system and increasing and participation of citizens in public policies for urban areas.
